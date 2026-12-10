@@ -33,7 +33,7 @@ window.SITE_DATA = {
       category: "Knitting",
       categoryLabel: "Knitting Workshop",
       date: "Nov 2026",
-      title: "Youth attend Knitting Workshop",
+      title: "Knitting and Stitches Workshop: Where Craft Meets Art",
       description:
         "Our heartfelt thanks to Ms. Chen for gathering us together and generously donating her time and materials to teach us how to knit.Through her guidance, we learned that knitting is more than a handmade craft. It is also a beautiful form of art.",
       images: [

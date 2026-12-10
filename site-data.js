@@ -30,7 +30,7 @@ window.SITE_DATA = {
   events: [
       {
       id: "november-knitting-workshop",
-      category: "exhibition",
+      category: "Knitting",
       categoryLabel: "Knitting Workshop",
       date: "Nov 2026",
       title: "Youth attend Knitting Workshop",

@@ -42,9 +42,9 @@ window.SITE_DATA = {
         { src: "images/Knitting_Workshop_03.jpg", caption: "Caption 3" },
         { src: "images/Knitting_Workshop_04.jpg", caption: "Caption 4" },
         { src: "images/Knitting_workshop_05.jpg", caption: "Caption 5" },
-        { src: "images/Knitting_Workshop_06.jpg", caption: "Caption 6" },
-        { src: "images/Knitting_Workshop_07.jpg", caption: "Caption 7" },
-        { src: "images/Knitting_Workshop_08.jpg", caption: "Caption 8" }
+        { src: "images/Knitting_Workshop_06.jpg", caption: "Youth Knitting Sample" },
+        { src: "images/Knitting_Workshop_07.jpg", caption: "Ms Chen's Knitting Sample" },
+        { src: "images/Knitting_Workshop_08.jpg", caption: "Ms Chen's Knitting Sample" }
       ]
     },
 

@@ -35,7 +35,7 @@ window.SITE_DATA = {
       date: "Nov 2026",
       title: "Youth attend Knitting Workshop",
       description:
-        "Our heartfelt thanks to Ms. Chen for gathering us together and generously donating her time and materials to teach us how to knit.Through her guidance, we learned that knitting is more than a handmade craft. It is also a beautiful form of art.",
+        "Our heartfelt thanks to Ms. Chen for gathering us together and generously donating her time and materials to teach us how to knit.",
       images: [
         { src: "images/Knitting_Workshop_01.jpg", caption: "Ms Chen show youth how to knitt" },
         { src: "images/Knitting_Workshop_02.jpg", caption: "Ms Chen teach knitting" },

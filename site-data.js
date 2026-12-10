@@ -37,8 +37,8 @@ window.SITE_DATA = {
       description:
         "Our heartfelt thanks to Ms. Chen for gathering us together and generously donating her time, materials, and expertise to teach us how to knit.Through her guidance, we learned that knitting is more than a handmade craft. It is also a beautiful form of art.",
       images: [
-        { src: "images/Knitting_Workshop_01.jpg", caption: "Ms. Chen patiently show youth how to stitches." },
-        { src: "images/Knitting_Workshop_02.jpg", caption: "Learning together: Ms. Chen guides hands-on knitting practice." },
+        { src: "images/Knitting_Workshop_01.jpg", caption: "Ms. Chen patiently show youth how to stitch." },
+        { src: "images/Knitting_Workshop_02.jpg", caption: "Ms. Chen guides hands-on knitting practice." },
         { src: "images/Knitting_Workshop_03.jpg", caption: "Youth practice casting on with Ms. Chen's guidance." },
         { src: "images/Knitting_Workshop_04.jpg", caption: "Youth and parents knitting side by side during the workshop. " },
         { src: "images/Knitting_workshop_05.jpg", caption: "Cozy Knitting night gathered by Ms Chen" },

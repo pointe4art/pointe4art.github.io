@@ -28,6 +28,26 @@ window.SITE_DATA = {
    * Categories: "exhibition" | "camp" | "community"
    */
   events: [
+      {
+      id: "november-knitting-workshop",
+      category: "exhibition",
+      categoryLabel: "Knitting Workshop",
+      date: "Nov 2026",
+      title: "Youth attend Knitting Workshop",
+      description:
+        "Youth volunteers and community members gathered to learn knitting and create handmade pieces together.",
+      images: [
+        { src: "images/Knitting Workshop_01.jpg", caption: "Caption 1" },
+        { src: "images/Knitting Workshop_02.jpg", caption: "Caption 2" },
+        { src: "images/Knitting Workshop_03.jpg", caption: "Caption 3" },
+        { src: "images/Knitting Workshop_04.jpg", caption: "Caption 4" },
+        { src: "images/Knitting Workshop_05.jpg", caption: "Caption 5" },
+        { src: "images/Knitting Workshop_06.jpg", caption: "Caption 6" },
+        { src: "images/Knitting Workshop_07.jpg", caption: "Caption 7" },
+        { src: "images/Knitting Workshop_08.jpg", caption: "Caption 8" }
+      ]
+    },
+
     {
       id: "sixth-exhibition-first",
       category: "exhibition",

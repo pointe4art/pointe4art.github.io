@@ -35,7 +35,7 @@ window.SITE_DATA = {
       date: "Nov 2026",
       title: "Youth attend Knitting Workshop",
       description:
-        "Youth volunteers and community members gathered to learn knitting and create handmade pieces together.",
+        "Our heartfelt thanks to Ms. Chen for gathering us together and generously donating her time and materials to teach us how to knit. Youth volunteers and community members learned the basics and created handmade pieces together, and Ms. Chen showed us that knitting is an art form too.",
       images: [
         { src: "images/Knitting Workshop_01.jpg", caption: "Caption 1" },
         { src: "images/Knitting Workshop_02.jpg", caption: "Caption 2" },
